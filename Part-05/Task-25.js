@@ -1,0 +1,10 @@
+let studentId;
+let firstName;
+let lastName;
+let dateOfBirth;
+let emailAddress;
+let enrolledCourses;
+let attendancePercentage;
+let assignmentGrades;
+let tuitionBalance;
+let isActive;
